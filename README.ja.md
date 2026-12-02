@@ -8,7 +8,7 @@
 
 **ピクセルの世界を、あなたの作品に。**
 
-池の波紋から銀河の衝突まで。ブラウザでリアルタイムに描画する、46 のピクセル実験です。
+池の波紋から銀河の衝突まで。ブラウザでリアルタイムに描画する、56 のピクセル実験です。
 
 <img src="docs/assets/badge-works.ja.svg" alt="作品"> <img src="docs/assets/badge-runtime.ja.svg" alt="実行"> <img src="docs/assets/badge-license.ja.svg" alt="ライセンス">
 
@@ -25,12 +25,39 @@
 <img src="docs/assets/showcase.gif" alt="実際の実行画面：波紋、魚群、銀河の衝突" width="850">
 </div>
 
-実際に動かした作品の映像です。46作品をオンラインで体験し、ソースをダウンロードして自分の作品に改造できます。
+実際に動かした作品の映像です。56作品をオンラインで体験し、ソースをダウンロードして自分の作品に改造できます。
 
 - **触ってみる：** 錦鯉に餌をあげ、磁場を動かし、霜を拭い、砂紋を描けます。
 - **変化を眺める：** 衛星が環になり、魚群がイルカを避け、星の軌跡が長い尾になります。
 - **場面に入り込む：** ボス戦、夕暮れのドライブ、パズルがはまると動き出す町。
 - **ソースを改造する：** 作品ごとに独立したフォルダー、ソース、説明を用意。ビルドや AI API は不要です。
+
+## 第6弾 · 10のピクセル実験
+
+雑多な物の山を90度回すと、壁の影が別の絵に変わります。ドミノの絵、雪の夜のアパート、レコードのスクラッチやミルクのしぶきも試せます。
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/shadow-sculpture/"><img src="works/shadow-sculpture/poster.webp" alt="雑多な物がつくる影" width="100%"><br><strong>雑多な物がつくる影</strong></a><br><sub>物の山を90度回すと、別のシルエットが現れます。</sub><br><a href="works/shadow-sculpture/source.js">ソース</a> · <a href="docs/works.ja.md#shadow-sculpture">操作説明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/domino-reveal/"><img src="works/domino-reveal/poster.webp" alt="倒れるドミノ、現れる絵" width="100%"><br><strong>倒れるドミノ、現れる絵</strong></a><br><sub>ドミノが列ごとに倒れ、子どもの描いた絵が現れます。</sub><br><a href="works/domino-reveal/source.js">ソース</a> · <a href="docs/works.ja.md#domino-reveal">操作説明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/snowy-apartment/"><img src="works/snowy-apartment/poster.webp" alt="雪の夜のアパート" width="100%"><br><strong>雪の夜のアパート</strong></a><br><sub>9つの部屋をのぞいたり、配達員が階段を上る様子を追ったりできます。</sub><br><a href="works/snowy-apartment/source.js">ソース</a> · <a href="docs/works.ja.md#snowy-apartment">操作説明</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/wobbly-pudding/"><img src="works/wobbly-pudding/poster.webp" alt="ぷるぷるプリン" width="100%"><br><strong>ぷるぷるプリン</strong></a><br><sub>プリンを引っ張り、揺らしたりスプーンですくったりできます。</sub><br><a href="works/wobbly-pudding/source.js">ソース</a> · <a href="docs/works.ja.md#wobbly-pudding">操作説明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/slow-motion-splash/"><img src="works/slow-motion-splash/poster.webp" alt="しぶきのスローモーション" width="100%"><br><strong>しぶきのスローモーション</strong></a><br><sub>ミルクの一滴が冠の形にはねます。</sub><br><a href="works/slow-motion-splash/source.js">ソース</a> · <a href="docs/works.ja.md#slow-motion-splash">操作説明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/octopus-camouflage/"><img src="works/octopus-camouflage/poster.webp" alt="タコの擬態" width="100%"><br><strong>タコの擬態</strong></a><br><sub>タコが周囲の色や模様に合わせて姿を変えます。</sub><br><a href="works/octopus-camouflage/source.js">ソース</a> · <a href="docs/works.ja.md#octopus-camouflage">操作説明</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/vinyl-scratcher/"><img src="works/vinyl-scratcher/poster.webp" alt="レコードのスクラッチ" width="100%"><br><strong>レコードのスクラッチ</strong></a><br><sub>レコードを逆に回すと音も逆再生になります。</sub><br><a href="works/vinyl-scratcher/source.js">ソース</a> · <a href="docs/works.ja.md#vinyl-scratcher">操作説明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/cosmic-zoom/"><img src="works/cosmic-zoom/poster.webp" alt="10の26乗" width="100%"><br><strong>10の26乗</strong></a><br><sub>湖畔から視点を引き、銀河の外まで広げます。</sub><br><a href="works/cosmic-zoom/source.js">ソース</a> · <a href="docs/works.ja.md#cosmic-zoom">操作説明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/stop-time-vfx/"><img src="works/stop-time-vfx/poster.webp" alt="時が止まる" width="100%"><br><strong>時が止まる</strong></a><br><sub>雨粒、葉、コインが止まり、時計の針が動き続けます。</sub><br><a href="works/stop-time-vfx/source.js">ソース</a> · <a href="docs/works.ja.md#stop-time-vfx">操作説明</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/firefly-synchrony/"><img src="works/firefly-synchrony/poster.webp" alt="ホタルの明滅がそろう" width="100%"><br><strong>ホタルの明滅がそろう</strong></a><br><sub>一か所の光がホタルの群れに広がります。</sub><br><a href="works/firefly-synchrony/source.js">ソース</a> · <a href="docs/works.ja.md#firefly-synchrony">操作説明</a></td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
+</table>
 
 ## 第5弾 · 5つのピクセル実験
 
@@ -226,7 +253,7 @@ source.js を読み、初期化、フレーム更新、描画の処理を特定�
 
 ## 更新と参加
 
-5回の公開で、現在は全46作品です。今後も新しい表現を不定期に公開する予定です。操作性、見た目、パフォーマンスの改善を歓迎します。問題の報告には作品名、ブラウザ、再現手順を記載してください。Pull Request には変更内容と、デモ・手動操作の確認結果を添えてください。原文の参加案内は [CONTRIBUTING.md](CONTRIBUTING.md) にあります。
+6回の公開で、現在は全56作品です。今後も新しい表現を不定期に公開する予定です。操作性、見た目、パフォーマンスの改善を歓迎します。問題の報告には作品名、ブラウザ、再現手順を記載してください。Pull Request には変更内容と、デモ・手動操作の確認結果を添えてください。原文の参加案内は [CONTRIBUTING.md](CONTRIBUTING.md) にあります。
 
 ## 作者とライセンス
 

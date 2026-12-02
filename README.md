@@ -2,15 +2,15 @@
 
 [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-<a href="https://ma1902056219-coder.github.io/openpixel/"><img src="docs/assets/openpixel-banner.gif" alt="OpenPixel：46个可以运行、探索和修改的像素小世界" width="100%"></a>
+<a href="https://ma1902056219-coder.github.io/openpixel/"><img src="docs/assets/openpixel-banner.gif" alt="OpenPixel：56个可以运行、探索和修改的像素小世界" width="100%"></a>
 
 # OpenPixel · 像素万象
 
 **把像素世界，变成你的作品。**
 
-46 个浏览器实时绘制的像素实验：从一滴水的涟漪，到两座星系的相撞。
+56 个浏览器实时绘制的像素实验：从一滴水的涟漪，到两座星系的相撞。
 
-<img src="docs/assets/badge-works.svg" alt="46件作品"> <img src="docs/assets/badge-runtime.svg" alt="浏览器运行"> <a href="LICENSE"><img src="docs/assets/badge-license.svg" alt="MIT许可"></a>
+<img src="docs/assets/badge-works.svg" alt="56件作品"> <img src="docs/assets/badge-runtime.svg" alt="浏览器运行"> <a href="LICENSE"><img src="docs/assets/badge-license.svg" alt="MIT许可"></a>
 
 [下载当前源码](https://github.com/ma1902056219-coder/openpixel/archive/refs/heads/main.zip) · [作品目录](#作品目录) · [开始运行](#开始运行) · [修改指南](docs/guide.md)
 
@@ -32,7 +32,34 @@
 - **走进场景**：首领战、落日驾驶、拼好后开始运动的微型世界。
 - **直接改源码**：每件作品独立成目录，附实际画面和中文说明，无需构建或 AI 接口。
 
-仓库首页、修改指南和46件作品的操作说明现提供中文、英文、日文、韩文。作品内界面及源码注释仍以中文为主。
+仓库首页、修改指南和56件作品的操作说明现提供中文、英文、日文、韩文。作品内界面及源码注释仍以中文为主。
+
+## 第六批新增 · 10 个像素实验
+
+同一堆杂物转过 90°，墙上就换了一幅影子。还可以看骨牌揭画、跟着快递员走进雪夜公寓，或亲手搓碟、放慢一滴牛奶落下的瞬间。
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/shadow-sculpture/"><img src="works/shadow-sculpture/poster.webp" alt="杂物的影子" width="100%"><br><strong>杂物的影子</strong></a><br><sub>一堆杂物，转 90° 投出两幅画</sub><br><a href="works/shadow-sculpture/source.js">查看源码</a> · <a href="works/shadow-sculpture/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/domino-reveal/"><img src="works/domino-reveal/poster.webp" alt="倒下的画" width="100%"><br><strong>倒下的画</strong></a><br><sub>六千多块骨牌倒下，地上才出现一幅画</sub><br><a href="works/domino-reveal/source.js">查看源码</a> · <a href="works/domino-reveal/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/snowy-apartment/"><img src="works/snowy-apartment/poster.webp" alt="雪夜公寓" width="100%"><br><strong>雪夜公寓</strong></a><br><sub>雪夜里，九个房间同时过着各自的晚上</sub><br><a href="works/snowy-apartment/source.js">查看源码</a> · <a href="works/snowy-apartment/README.md">操作说明</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/wobbly-pudding/"><img src="works/wobbly-pudding/poster.webp" alt="布丁" width="100%"><br><strong>布丁</strong></a><br><sub>布丁可以拉歪，还能挖掉一口</sub><br><a href="works/wobbly-pudding/source.js">查看源码</a> · <a href="works/wobbly-pudding/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/slow-motion-splash/"><img src="works/slow-motion-splash/poster.webp" alt="水花慢放" width="100%"><br><strong>水花慢放</strong></a><br><sub>一滴牛奶砸出皇冠，水坑再反弹成水柱</sub><br><a href="works/slow-motion-splash/source.js">查看源码</a> · <a href="works/slow-motion-splash/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/octopus-camouflage/"><img src="works/octopus-camouflage/poster.webp" alt="章鱼变色" width="100%"><br><strong>章鱼变色</strong></a><br><sub>点一下珊瑚，章鱼马上开始学它的颜色</sub><br><a href="works/octopus-camouflage/source.js">查看源码</a> · <a href="works/octopus-camouflage/README.md">操作说明</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/vinyl-scratcher/"><img src="works/vinyl-scratcher/poster.webp" alt="黑胶唱片" width="100%"><br><strong>黑胶唱片</strong></a><br><sub>用手搓唱片，音乐真的会倒着走</sub><br><a href="works/vinyl-scratcher/source.js">查看源码</a> · <a href="works/vinyl-scratcher/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/cosmic-zoom/"><img src="works/cosmic-zoom/poster.webp" alt="十的二十六次方" width="100%"><br><strong>十的二十六次方</strong></a><br><sub>从湖边的一个人，拉到整个可观测宇宙</sub><br><a href="works/cosmic-zoom/source.js">查看源码</a> · <a href="works/cosmic-zoom/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/stop-time-vfx/"><img src="works/stop-time-vfx/poster.webp" alt="时间停止" width="100%"><br><strong>时间停止</strong></a><br><sub>雨滴全停在半空，只有钟表还在走</sub><br><a href="works/stop-time-vfx/source.js">查看源码</a> · <a href="works/stop-time-vfx/README.md">操作说明</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/firefly-synchrony/"><img src="works/firefly-synchrony/poster.webp" alt="萤火同步" width="100%"><br><strong>萤火同步</strong></a><br><sub>三百只萤火虫，从各闪各的到一起亮</sub><br><a href="works/firefly-synchrony/source.js">查看源码</a> · <a href="works/firefly-synchrony/README.md">操作说明</a></td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
+</table>
 
 ## 第五批新增 · 5 个像素实验
 
@@ -122,7 +149,7 @@ python -m http.server 8080 --bind 127.0.0.1
 
 ## 作品目录
 
-**点击图卡直接在线体验；每件作品另附操作说明与源码，也可下载后离线运行。** 当前合集共 46 件，每件都附可编辑的 `source.js`。
+**点击图卡直接在线体验；每件作品另附操作说明与源码，也可下载后离线运行。** 当前合集共 56 件，每件都附可编辑的 `source.js`。
 
 ### 互动与材质
 
@@ -240,7 +267,7 @@ openpixel/
 
 ## 参与与更新
 
-当前已分五批开放 46 件，后续继续按批次补充。欢迎提交交互改进、性能优化和你的新版本，详见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+当前已分六批开放 56 件，后续继续按批次补充。欢迎提交交互改进、性能优化和你的新版本，详见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 遇到问题时，请在 [Issues](https://github.com/ma1902056219-coder/openpixel/issues) 写清作品名、浏览器和复现步骤。
 

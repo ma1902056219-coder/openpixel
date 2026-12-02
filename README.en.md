@@ -8,7 +8,7 @@
 
 **Make these pixel worlds your own.**
 
-46 pixel experiments rendered in real time in your browser, from ripples on a pond to colliding galaxies.
+56 pixel experiments rendered in real time in your browser, from ripples on a pond to colliding galaxies.
 
 <img src="docs/assets/badge-works.en.svg" alt="Artworks"> <img src="docs/assets/badge-runtime.en.svg" alt="Runs in"> <img src="docs/assets/badge-license.en.svg" alt="License">
 
@@ -25,12 +25,39 @@
 <img src="docs/assets/showcase.gif" alt="Actual runtime footage: ripples, schooling fish and colliding galaxies" width="850">
 </div>
 
-Captured from the running artworks. Try any of the 46 works online, or download the source to make it your own.
+Captured from the running artworks. Try any of the 56 works online, or download the source to make it your own.
 
 - **Reach in:** feed koi, move a magnetic field, wipe frost and rake sand.
 - **Watch it evolve:** moons form rings, fish avoid a dolphin and stars draw long tails.
 - **Take over a scene:** a boss encounter, a sunset drive and a town that wakes up as a puzzle is assembled.
 - **Edit the source:** each artwork has its own folder, source and instructions. No build step or AI API is required.
+
+## Batch 06 · Ten new pixel experiments
+
+Turn a pile of objects 90° to reveal a second shadow. Watch dominoes uncover a picture, follow a courier through a snowy apartment, or try scratching a record and slowing down a splash.
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/shadow-sculpture/"><img src="works/shadow-sculpture/poster.webp" alt="Shadows from a Pile of Objects" width="100%"><br><strong>Shadows from a Pile of Objects</strong></a><br><sub>Turn the pile 90° to reveal a second silhouette.</sub><br><a href="works/shadow-sculpture/source.js">Source</a> · <a href="docs/works.en.md#shadow-sculpture">Controls</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/domino-reveal/"><img src="works/domino-reveal/poster.webp" alt="The Picture That Falls into Place" width="100%"><br><strong>The Picture That Falls into Place</strong></a><br><sub>A field of dominoes reveals a child’s drawing as it falls.</sub><br><a href="works/domino-reveal/source.js">Source</a> · <a href="docs/works.en.md#domino-reveal">Controls</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/snowy-apartment/"><img src="works/snowy-apartment/poster.webp" alt="Apartment on a Snowy Night" width="100%"><br><strong>Apartment on a Snowy Night</strong></a><br><sub>Explore nine rooms or follow a courier up the stairs.</sub><br><a href="works/snowy-apartment/source.js">Source</a> · <a href="docs/works.en.md#snowy-apartment">Controls</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/wobbly-pudding/"><img src="works/wobbly-pudding/poster.webp" alt="Wobbly Pudding" width="100%"><br><strong>Wobbly Pudding</strong></a><br><sub>Stretch a pudding, let it wobble, and scoop out a bite.</sub><br><a href="works/wobbly-pudding/source.js">Source</a> · <a href="docs/works.en.md#wobbly-pudding">Controls</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/slow-motion-splash/"><img src="works/slow-motion-splash/poster.webp" alt="Splash in Slow Motion" width="100%"><br><strong>Splash in Slow Motion</strong></a><br><sub>Watch a drop of milk splash into a crown.</sub><br><a href="works/slow-motion-splash/source.js">Source</a> · <a href="docs/works.en.md#slow-motion-splash">Controls</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/octopus-camouflage/"><img src="works/octopus-camouflage/poster.webp" alt="Octopus Camouflage" width="100%"><br><strong>Octopus Camouflage</strong></a><br><sub>An octopus takes on the colors and textures of its surroundings.</sub><br><a href="works/octopus-camouflage/source.js">Source</a> · <a href="docs/works.en.md#octopus-camouflage">Controls</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/vinyl-scratcher/"><img src="works/vinyl-scratcher/poster.webp" alt="Vinyl Scratcher" width="100%"><br><strong>Vinyl Scratcher</strong></a><br><sub>Drag the record backwards to hear the sound reverse.</sub><br><a href="works/vinyl-scratcher/source.js">Source</a> · <a href="docs/works.en.md#vinyl-scratcher">Controls</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/cosmic-zoom/"><img src="works/cosmic-zoom/poster.webp" alt="Ten to the Twenty-Sixth Power" width="100%"><br><strong>Ten to the Twenty-Sixth Power</strong></a><br><sub>Zoom out from a lakeside scene through the galaxy.</sub><br><a href="works/cosmic-zoom/source.js">Source</a> · <a href="docs/works.en.md#cosmic-zoom">Controls</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/stop-time-vfx/"><img src="works/stop-time-vfx/poster.webp" alt="Time Stop" width="100%"><br><strong>Time Stop</strong></a><br><sub>Rain, leaves, and a coin freeze while a clock hand keeps moving.</sub><br><a href="works/stop-time-vfx/source.js">Source</a> · <a href="docs/works.en.md#stop-time-vfx">Controls</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/firefly-synchrony/"><img src="works/firefly-synchrony/poster.webp" alt="Firefly Synchrony" width="100%"><br><strong>Firefly Synchrony</strong></a><br><sub>A pulse of light travels through a swarm of fireflies.</sub><br><a href="works/firefly-synchrony/source.js">Source</a> · <a href="docs/works.en.md#firefly-synchrony">Controls</a></td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
+</table>
 
 ## Batch 05 · Five new pixel experiments
 
@@ -226,7 +253,7 @@ These are pixel-art and small gameplay experiments. Combat and driving retain si
 
 ## Updates and contributions
 
-The collection now includes 46 artworks across five batches. More effects will be shared from time to time. Improvements to interaction, visuals and performance are welcome. For issues, include the artwork name, browser and steps to reproduce. For a pull request, explain your change and check both demo and manual modes. See [CONTRIBUTING.md](CONTRIBUTING.md) for the original Chinese guidelines.
+The collection now includes 56 artworks across six batches. More effects will be shared from time to time. Improvements to interaction, visuals and performance are welcome. For issues, include the artwork name, browser and steps to reproduce. For a pull request, explain your change and check both demo and manual modes. See [CONTRIBUTING.md](CONTRIBUTING.md) for the original Chinese guidelines.
 
 ## Author and license
 

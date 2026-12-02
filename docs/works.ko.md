@@ -590,3 +590,125 @@ Space로 정지, 좌우 화살표로 프레임 이동, R로 다시 재생, O로 
 “字掉下来”는 글자가 떨어지는 장면, “火车”는 기차 장면입니다. “声音”을 켜면 원판이 돌아가는 소리와 음악이 들립니다.
 
 `works/flipdot-night/index.html` · [source.js](../works/flipdot-night/source.js)
+
+## 여섯 번째 공개
+
+<a id="shadow-sculpture"></a>
+
+### 잡동사니가 만든 그림자 / 杂物的影子
+
+[▶ 온라인 체험](https://ma1902056219-coder.github.io/openpixel/works/shadow-sculpture/)
+
+잡동사니를 90도 돌리면 다른 실루엣이 나타납니다.
+
+“背靠背”는 등을 맞댄 모습, “面对面”은 손을 잡은 모습입니다. “再转一圈”을 누르면 회전판이 한 바퀴 더 돕니다.
+
+`works/shadow-sculpture/index.html` · [source.js](../works/shadow-sculpture/source.js)
+
+<a id="domino-reveal"></a>
+
+### 도미노가 밝혀낸 그림 / 倒下的画
+
+[▶ 온라인 체험](https://ma1902056219-coder.github.io/openpixel/works/domino-reveal/)
+
+도미노가 한 줄씩 쓰러지며 아이가 그린 그림이 나타납니다.
+
+“推第一块”로 시작합니다. “分叉”는 갈림길, “台阶”는 계단, “方阵”은 마지막 배열, “整幅画”는 완성된 그림으로 이동합니다.
+
+`works/domino-reveal/index.html` · [source.js](../works/domino-reveal/source.js)
+
+<a id="snowy-apartment"></a>
+
+### 눈 내리는 밤의 아파트 / 雪夜公寓
+
+[▶ 온라인 체험](https://ma1902056219-coder.github.io/openpixel/works/snowy-apartment/)
+
+아홉 방을 둘러보거나 배달원이 계단을 오르는 모습을 따라갑니다.
+
+방을 누르면 확대되고 다시 누르면 전체가 보입니다. “跟拍快递员”은 배달원을 따라가고 “全景”은 전체 화면으로 돌아갑니다.
+
+`works/snowy-apartment/index.html` · [source.js](../works/snowy-apartment/source.js)
+
+<a id="wobbly-pudding"></a>
+
+### 말랑말랑 푸딩 / 布丁
+
+[▶ 온라인 체험](https://ma1902056219-coder.github.io/openpixel/works/wobbly-pudding/)
+
+푸딩을 당겨 흔들고 숟가락으로 한 입 뜰 수 있습니다.
+
+푸딩을 끌었다 놓으면 흔들립니다. 한 번 누르면 한 입 뜨고 “再来一个”으로 새 푸딩을 꺼낼 수 있습니다.
+
+`works/wobbly-pudding/index.html` · [source.js](../works/wobbly-pudding/source.js)
+
+<a id="slow-motion-splash"></a>
+
+### 물보라 슬로 모션 / 水花慢放
+
+[▶ 온라인 체험](https://ma1902056219-coder.github.io/openpixel/works/slow-motion-splash/)
+
+우유 한 방울이 튀어 왕관 모양을 만듭니다.
+
+표면을 누르면 한 방울이 떨어집니다. 길게 누르면 속도가 10분의 1이 되고 “换液体”로 네 가지 액체를 바꿉니다.
+
+`works/slow-motion-splash/index.html` · [source.js](../works/slow-motion-splash/source.js)
+
+<a id="octopus-camouflage"></a>
+
+### 문어의 위장 / 章鱼变色
+
+[▶ 온라인 체험](https://ma1902056219-coder.github.io/openpixel/works/octopus-camouflage/)
+
+문어가 주변의 색과 무늬를 따라 바뀝니다.
+
+바위, 산호, 해초, 모래를 눌러 위장색을 바꿉니다. 몸 위를 쓸면 색의 파동이 퍼지고 문어를 누르면 먹물을 뿜습니다.
+
+`works/octopus-camouflage/index.html` · [source.js](../works/octopus-camouflage/source.js)
+
+<a id="vinyl-scratcher"></a>
+
+### 음반 스크래치 / 黑胶唱片
+
+[▶ 온라인 체험](https://ma1902056219-coder.github.io/openpixel/works/vinyl-scratcher/)
+
+음반을 뒤로 돌리면 소리도 역재생됩니다.
+
+소리를 켜고 음반을 앞뒤로 끕니다. 누른 채 멈추면 소리가 멎고 손을 떼면 원래 속도로 돌아갑니다. 오른쪽에서 속도를 조절합니다.
+
+`works/vinyl-scratcher/index.html` · [source.js](../works/vinyl-scratcher/source.js)
+
+<a id="cosmic-zoom"></a>
+
+### 10의 26제곱 / 十的二十六次方
+
+[▶ 온라인 체험](https://ma1902056219-coder.github.io/openpixel/works/cosmic-zoom/)
+
+호숫가에서 출발해 은하를 지나갈 때까지 화면을 축소합니다.
+
+“手动尺度”를 켜고 “尺度” 슬라이더를 움직여 원하는 크기로 이동합니다. 수동 모드를 끄면 자동으로 확대와 축소가 이어집니다.
+
+`works/cosmic-zoom/index.html` · [source.js](../works/cosmic-zoom/source.js)
+
+<a id="stop-time-vfx"></a>
+
+### 시간 정지 / 时间停止
+
+[▶ 온라인 체험](https://ma1902056219-coder.github.io/openpixel/works/stop-time-vfx/)
+
+빗방울, 낙엽, 동전은 멈추고 시곗바늘은 계속 움직입니다.
+
+“重播”로 다시 재생하고 “暂停”으로 멈춥니다. “◀ 帧”, “帧 ▶”로 이동하거나 프레임 표에서 고릅니다.
+
+`works/stop-time-vfx/index.html` · [source.js](../works/stop-time-vfx/source.js)
+
+<a id="firefly-synchrony"></a>
+
+### 반딧불이의 동기화 / 萤火同步
+
+[▶ 온라인 체험](https://ma1902056219-coder.github.io/openpixel/works/firefly-synchrony/)
+
+한 번의 빛이 반딧불이 무리 전체로 퍼집니다.
+
+리듬을 맞춰 누르면 빛이 퍼집니다. 길게 눌러 불러 모으거나 끌어서 흩뜨릴 수 있습니다. “打乱节奏”로 점멸 타이밍을 섞습니다.
+
+`works/firefly-synchrony/index.html` · [source.js](../works/firefly-synchrony/source.js)

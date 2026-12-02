@@ -74,3 +74,18 @@
 | 喷漆 | `pixel-explore/interactive-art-3/index.html` | `fe1354c613e260ea0c6b905148cbd637c0db5706dbf98b1fb574c3c69af4821d` |
 | 撞钟 | `pixel-explore/interactive-art-2/index.html` | `49e8a9293072efd4904e417f4aa8b15aa9f0e4a35f2735427cfd7b5ee04088d4` |
 | 翻片屏的一夜 | `pixel-explore/new-frontiers/index.html` | `e4969f2d07bf55640654b1aefa8a3655f939a931e8b9ae47b21121020da3a88d` |
+
+## 第六批 · 2026-12-03
+
+| 作品 | 原文件 | 原文件 SHA-256 |
+|---|---|---|
+| 杂物的影子 | `pixel-explore/new-frontiers-2/index.html` | `d3140237ede5b12b64a6d2c870b727fbb0c6e9481104cd55843705d3827a8c0d` |
+| 倒下的画 | `pixel-explore/new-frontiers/index.html` | `e4969f2d07bf55640654b1aefa8a3655f939a931e8b9ae47b21121020da3a88d` |
+| 雪夜公寓 | `pixel-explore/masterworks/index.html` | `53715e4ebaa927c0198789ab3f3eeef34aa1bb8ff6fa6656adabc01c2fdfc30c` |
+| 布丁 | `pixel-explore/interactive-art-4/index.html` | `c956e2f54eda001f76455613bca4494e3a0ef95191720eab4dec513627c0f409` |
+| 水花慢放 | `pixel-explore/interactive-art-4/index.html` | `c956e2f54eda001f76455613bca4494e3a0ef95191720eab4dec513627c0f409` |
+| 章鱼变色 | `pixel-explore/interactive-art-3/index.html` | `fe1354c613e260ea0c6b905148cbd637c0db5706dbf98b1fb574c3c69af4821d` |
+| 黑胶唱片 | `pixel-explore/interactive-art-4/index.html` | `c956e2f54eda001f76455613bca4494e3a0ef95191720eab4dec513627c0f409` |
+| 十的二十六次方 | `world-styles/micro-macro/index.html` | `02e979d8eb8697130486d3f6acfc39d41c8743ca94912c676b9bf972db45f732` |
+| 时间停止 | `pixel-explore/vfx/index.html` | `98d507a2ff3aaadd285a04a9a4ab1456cf9cdf1ff7eb9c41b806f5935e92ad5c` |
+| 萤火同步 | `pixel-explore/interactive-art-4/index.html` | `c956e2f54eda001f76455613bca4494e3a0ef95191720eab4dec513627c0f409` |

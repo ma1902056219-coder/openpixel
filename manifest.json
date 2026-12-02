@@ -918,5 +918,205 @@
     },
     "batch": 5,
     "preview": "https://ma1902056219-coder.github.io/openpixel/works/flipdot-night/"
+  },
+  {
+    "order": 47,
+    "slug": "shadow-sculpture",
+    "title": "杂物的影子",
+    "group": "空间与错觉",
+    "summary": "一堆杂物，转 90° 投出两幅画",
+    "url": "works/shadow-sculpture/index.html",
+    "source": "works/shadow-sculpture/source.html",
+    "poster": "works/shadow-sculpture/poster.webp",
+    "origin_id": "pixel-explore--new-frontiers-2--index::shadow::0",
+    "origin_path": "pixel-explore/new-frontiers-2/index.html",
+    "origin_sha256": "d3140237ede5b12b64a6d2c870b727fbb0c6e9481104cd55843705d3827a8c0d",
+    "source_sha256": "0929379d4ed9d8636d69a3852650b7157a63495ccda7085297b40211ee1df7dc",
+    "source_bytes": 29112,
+    "poster_capture": {
+      "method": "native-runtime"
+    },
+    "batch": 6,
+    "preview": "https://ma1902056219-coder.github.io/openpixel/works/shadow-sculpture/"
+  },
+  {
+    "order": 48,
+    "slug": "domino-reveal",
+    "title": "倒下的画",
+    "group": "像素画卷",
+    "summary": "六千多块骨牌倒下，地上才出现一幅画",
+    "url": "works/domino-reveal/index.html",
+    "source": "works/domino-reveal/source.html",
+    "poster": "works/domino-reveal/poster.webp",
+    "origin_id": "pixel-explore--new-frontiers--index::domino::0",
+    "origin_path": "pixel-explore/new-frontiers/index.html",
+    "origin_sha256": "e4969f2d07bf55640654b1aefa8a3655f939a931e8b9ae47b21121020da3a88d",
+    "source_sha256": "88afe844087e09608eb70141dcb385810cb48304a09612ce43dc1b74775defc3",
+    "source_bytes": 37513,
+    "poster_capture": {
+      "method": "native-runtime"
+    },
+    "batch": 6,
+    "preview": "https://ma1902056219-coder.github.io/openpixel/works/domino-reveal/"
+  },
+  {
+    "order": 49,
+    "slug": "snowy-apartment",
+    "title": "雪夜公寓",
+    "group": "像素画卷",
+    "summary": "雪夜里，九个房间同时过着各自的晚上",
+    "url": "works/snowy-apartment/index.html",
+    "source": "works/snowy-apartment/source.html",
+    "poster": "works/snowy-apartment/poster.webp",
+    "origin_id": "pixel-explore--masterworks--index::apartment::0",
+    "origin_path": "pixel-explore/masterworks/index.html",
+    "origin_sha256": "53715e4ebaa927c0198789ab3f3eeef34aa1bb8ff6fa6656adabc01c2fdfc30c",
+    "source_sha256": "4a059c00362507f947418c4aeb8be9ee0a0d9396f5fc9b5b57385501e08422e8",
+    "source_bytes": 55892,
+    "poster_capture": {
+      "method": "native-runtime"
+    },
+    "batch": 6,
+    "preview": "https://ma1902056219-coder.github.io/openpixel/works/snowy-apartment/"
+  },
+  {
+    "order": 50,
+    "slug": "wobbly-pudding",
+    "title": "布丁",
+    "group": "互动与材质",
+    "summary": "布丁可以拉歪，还能挖掉一口",
+    "url": "works/wobbly-pudding/index.html",
+    "source": "works/wobbly-pudding/source.html",
+    "poster": "works/wobbly-pudding/poster.webp",
+    "origin_id": "pixel-explore--interactive-art-4--index::pudding::0",
+    "origin_path": "pixel-explore/interactive-art-4/index.html",
+    "origin_sha256": "c956e2f54eda001f76455613bca4494e3a0ef95191720eab4dec513627c0f409",
+    "source_sha256": "47f8de1b9ec7bf23e8ca3c5f3269a50109aeb82b295f2257335471907ddc0799",
+    "source_bytes": 42383,
+    "poster_capture": {
+      "method": "native-runtime"
+    },
+    "batch": 6,
+    "preview": "https://ma1902056219-coder.github.io/openpixel/works/wobbly-pudding/"
+  },
+  {
+    "order": 51,
+    "slug": "slow-motion-splash",
+    "title": "水花慢放",
+    "group": "互动与材质",
+    "summary": "一滴牛奶砸出皇冠，水坑再反弹成水柱",
+    "url": "works/slow-motion-splash/index.html",
+    "source": "works/slow-motion-splash/source.html",
+    "poster": "works/slow-motion-splash/poster.webp",
+    "origin_id": "pixel-explore--interactive-art-4--index::splash::0",
+    "origin_path": "pixel-explore/interactive-art-4/index.html",
+    "origin_sha256": "c956e2f54eda001f76455613bca4494e3a0ef95191720eab4dec513627c0f409",
+    "source_sha256": "19c1cf95b78ffbf59a6d62b97563e0f168f3474db999a45ab46a14bddf0103d4",
+    "source_bytes": 37392,
+    "poster_capture": {
+      "method": "native-runtime"
+    },
+    "batch": 6,
+    "preview": "https://ma1902056219-coder.github.io/openpixel/works/slow-motion-splash/"
+  },
+  {
+    "order": 52,
+    "slug": "octopus-camouflage",
+    "title": "章鱼变色",
+    "group": "自然与宇宙",
+    "summary": "点一下珊瑚，章鱼马上开始学它的颜色",
+    "url": "works/octopus-camouflage/index.html",
+    "source": "works/octopus-camouflage/source.html",
+    "poster": "works/octopus-camouflage/poster.webp",
+    "origin_id": "pixel-explore--interactive-art-3--index::octopus::0",
+    "origin_path": "pixel-explore/interactive-art-3/index.html",
+    "origin_sha256": "fe1354c613e260ea0c6b905148cbd637c0db5706dbf98b1fb574c3c69af4821d",
+    "source_sha256": "8f11b6a8278b42e0fd131bb5e95fa39df3151e8552ff166acb7ca06aa2df2eb8",
+    "source_bytes": 40994,
+    "poster_capture": {
+      "method": "native-runtime"
+    },
+    "batch": 6,
+    "preview": "https://ma1902056219-coder.github.io/openpixel/works/octopus-camouflage/"
+  },
+  {
+    "order": 53,
+    "slug": "vinyl-scratcher",
+    "title": "黑胶唱片",
+    "group": "互动与材质",
+    "summary": "用手搓唱片，音乐真的会倒着走",
+    "url": "works/vinyl-scratcher/index.html",
+    "source": "works/vinyl-scratcher/source.html",
+    "poster": "works/vinyl-scratcher/poster.webp",
+    "origin_id": "pixel-explore--interactive-art-4--index::vinyl::0",
+    "origin_path": "pixel-explore/interactive-art-4/index.html",
+    "origin_sha256": "c956e2f54eda001f76455613bca4494e3a0ef95191720eab4dec513627c0f409",
+    "source_sha256": "c4fe8429a708622203e79c75d7833e92a4c4fef76e306887e981e59b79faa6f0",
+    "source_bytes": 40363,
+    "poster_capture": {
+      "method": "native-runtime"
+    },
+    "batch": 6,
+    "preview": "https://ma1902056219-coder.github.io/openpixel/works/vinyl-scratcher/"
+  },
+  {
+    "order": 54,
+    "slug": "cosmic-zoom",
+    "title": "十的二十六次方",
+    "group": "自然与宇宙",
+    "summary": "从湖边的一个人，拉到整个可观测宇宙",
+    "url": "works/cosmic-zoom/index.html",
+    "source": "works/cosmic-zoom/source.html",
+    "poster": "works/cosmic-zoom/poster.webp",
+    "origin_id": "world-styles--micro-macro--index::zoom::0",
+    "origin_path": "world-styles/micro-macro/index.html",
+    "origin_sha256": "02e979d8eb8697130486d3f6acfc39d41c8743ca94912c676b9bf972db45f732",
+    "source_sha256": "7d1395557f32eb951deaabd7f65975ecdda1bc239fc041760e742d1b2351cd4e",
+    "source_bytes": 39584,
+    "poster_capture": {
+      "method": "native-runtime"
+    },
+    "batch": 6,
+    "preview": "https://ma1902056219-coder.github.io/openpixel/works/cosmic-zoom/"
+  },
+  {
+    "order": 55,
+    "slug": "stop-time-vfx",
+    "title": "时间停止",
+    "group": "可玩场景",
+    "summary": "雨滴全停在半空，只有钟表还在走",
+    "url": "works/stop-time-vfx/index.html",
+    "source": "works/stop-time-vfx/source.html",
+    "poster": "works/stop-time-vfx/poster.webp",
+    "origin_id": "pixel-explore--vfx--index::timestop::0",
+    "origin_path": "pixel-explore/vfx/index.html",
+    "origin_sha256": "98d507a2ff3aaadd285a04a9a4ab1456cf9cdf1ff7eb9c41b806f5935e92ad5c",
+    "source_sha256": "8b5f1f17c2f207367ebf6159af5f47891294583e19991d842ce6c276704acac8",
+    "source_bytes": 37982,
+    "poster_capture": {
+      "method": "native-runtime"
+    },
+    "batch": 6,
+    "preview": "https://ma1902056219-coder.github.io/openpixel/works/stop-time-vfx/"
+  },
+  {
+    "order": 56,
+    "slug": "firefly-synchrony",
+    "title": "萤火同步",
+    "group": "自然与宇宙",
+    "summary": "三百只萤火虫，从各闪各的到一起亮",
+    "url": "works/firefly-synchrony/index.html",
+    "source": "works/firefly-synchrony/source.html",
+    "poster": "works/firefly-synchrony/poster.webp",
+    "origin_id": "pixel-explore--interactive-art-4--index::fireflies::0",
+    "origin_path": "pixel-explore/interactive-art-4/index.html",
+    "origin_sha256": "c956e2f54eda001f76455613bca4494e3a0ef95191720eab4dec513627c0f409",
+    "source_sha256": "b08cd6e28b27ca277bd94c9c2f1b6590eee152e39b366329ba41eaefc422cc72",
+    "source_bytes": 37385,
+    "poster_capture": {
+      "method": "native-runtime"
+    },
+    "batch": 6,
+    "preview": "https://ma1902056219-coder.github.io/openpixel/works/firefly-synchrony/"
   }
 ]

@@ -590,3 +590,125 @@ Station lettering falls away and becomes a field of sand.
 Use “字掉下来” for the falling letters and “火车” for the train. “声音” enables the mechanical clicks and music.
 
 `works/flipdot-night/index.html` · [source.js](../works/flipdot-night/source.js)
+
+## Batch 06
+
+<a id="shadow-sculpture"></a>
+
+### Shadows from a Pile of Objects / 杂物的影子
+
+[▶ Try it online](https://ma1902056219-coder.github.io/openpixel/works/shadow-sculpture/)
+
+Turn the pile 90° to reveal a second silhouette.
+
+Choose “背靠背” for the back-to-back silhouette, “面对面” for the hand-holding silhouette, or “再转一圈” to watch another turn.
+
+`works/shadow-sculpture/index.html` · [source.js](../works/shadow-sculpture/source.js)
+
+<a id="domino-reveal"></a>
+
+### The Picture That Falls into Place / 倒下的画
+
+[▶ Try it online](https://ma1902056219-coder.github.io/openpixel/works/domino-reveal/)
+
+A field of dominoes reveals a child’s drawing as it falls.
+
+“推第一块” starts the chain, “分叉” skips to the split, “台阶” to the stairs, and “方阵” to the main field. Select “整幅画” to see the finished picture.
+
+`works/domino-reveal/index.html` · [source.js](../works/domino-reveal/source.js)
+
+<a id="snowy-apartment"></a>
+
+### Apartment on a Snowy Night / 雪夜公寓
+
+[▶ Try it online](https://ma1902056219-coder.github.io/openpixel/works/snowy-apartment/)
+
+Explore nine rooms or follow a courier up the stairs.
+
+Click a room to zoom and click again to return to the wide view. “跟拍快递员” follows the courier and “全景” restores the wide view.
+
+`works/snowy-apartment/index.html` · [source.js](../works/snowy-apartment/source.js)
+
+<a id="wobbly-pudding"></a>
+
+### Wobbly Pudding / 布丁
+
+[▶ Try it online](https://ma1902056219-coder.github.io/openpixel/works/wobbly-pudding/)
+
+Stretch a pudding, let it wobble, and scoop out a bite.
+
+Drag the pudding and release. Tap it to take a spoonful, or select “再来一个” to start with a fresh pudding.
+
+`works/wobbly-pudding/index.html` · [source.js](../works/wobbly-pudding/source.js)
+
+<a id="slow-motion-splash"></a>
+
+### Splash in Slow Motion / 水花慢放
+
+[▶ Try it online](https://ma1902056219-coder.github.io/openpixel/works/slow-motion-splash/)
+
+Watch a drop of milk splash into a crown.
+
+Tap the surface to drop a bead of liquid. Hold down to slow time to one tenth, and use “换液体” to cycle through four liquids.
+
+`works/slow-motion-splash/index.html` · [source.js](../works/slow-motion-splash/source.js)
+
+<a id="octopus-camouflage"></a>
+
+### Octopus Camouflage / 章鱼变色
+
+[▶ Try it online](https://ma1902056219-coder.github.io/openpixel/works/octopus-camouflage/)
+
+An octopus takes on the colors and textures of its surroundings.
+
+Tap the reef, coral, seaweed, or sand to change its camouflage. Stroke the octopus to send color ripples across it, or tap it to see it squirt ink.
+
+`works/octopus-camouflage/index.html` · [source.js](../works/octopus-camouflage/source.js)
+
+<a id="vinyl-scratcher"></a>
+
+### Vinyl Scratcher / 黑胶唱片
+
+[▶ Try it online](https://ma1902056219-coder.github.io/openpixel/works/vinyl-scratcher/)
+
+Drag the record backwards to hear the sound reverse.
+
+Enable sound and drag the record in either direction. Hold it still to stop playback and release it to let the motor resume. The right-hand slider adjusts pitch.
+
+`works/vinyl-scratcher/index.html` · [source.js](../works/vinyl-scratcher/source.js)
+
+<a id="cosmic-zoom"></a>
+
+### Ten to the Twenty-Sixth Power / 十的二十六次方
+
+[▶ Try it online](https://ma1902056219-coder.github.io/openpixel/works/cosmic-zoom/)
+
+Zoom out from a lakeside scene through the galaxy.
+
+Enable “手动尺度”, then move the “尺度” slider to pick a scale. Turn off manual mode to resume the animated zoom.
+
+`works/cosmic-zoom/index.html` · [source.js](../works/cosmic-zoom/source.js)
+
+<a id="stop-time-vfx"></a>
+
+### Time Stop / 时间停止
+
+[▶ Try it online](https://ma1902056219-coder.github.io/openpixel/works/stop-time-vfx/)
+
+Rain, leaves, and a coin freeze while a clock hand keeps moving.
+
+Use “重播” or “暂停” to replay or pause. Use “◀ 帧” and “帧 ▶” to step through frames, or select a cell in the sprite sheet.
+
+`works/stop-time-vfx/index.html` · [source.js](../works/stop-time-vfx/source.js)
+
+<a id="firefly-synchrony"></a>
+
+### Firefly Synchrony / 萤火同步
+
+[▶ Try it online](https://ma1902056219-coder.github.io/openpixel/works/firefly-synchrony/)
+
+A pulse of light travels through a swarm of fireflies.
+
+Tap to set the rhythm, hold to attract nearby fireflies, and drag to scatter them. “打乱节奏” resets their phases.
+
+`works/firefly-synchrony/index.html` · [source.js](../works/firefly-synchrony/source.js)

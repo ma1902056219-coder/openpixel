@@ -590,3 +590,125 @@ Space で停止、左右矢印でコマ送り、R で再生、O でオニオン�
 「字掉下来」で文字が落ちる場面、「火车」で列車へ移動できます。「声音」で反転音と音楽を有効にします。
 
 `works/flipdot-night/index.html` · [source.js](../works/flipdot-night/source.js)
+
+## 第6弾
+
+<a id="shadow-sculpture"></a>
+
+### 雑多な物がつくる影 / 杂物的影子
+
+[▶ オンラインで体験](https://ma1902056219-coder.github.io/openpixel/works/shadow-sculpture/)
+
+物の山を90度回すと、別のシルエットが現れます。
+
+「背靠背」で背中合わせ、「面对面」で手をつなぐ影に切り替えます。「再转一圈」で台をもう一周回せます。
+
+`works/shadow-sculpture/index.html` · [source.js](../works/shadow-sculpture/source.js)
+
+<a id="domino-reveal"></a>
+
+### 倒れるドミノ、現れる絵 / 倒下的画
+
+[▶ オンラインで体験](https://ma1902056219-coder.github.io/openpixel/works/domino-reveal/)
+
+ドミノが列ごとに倒れ、子どもの描いた絵が現れます。
+
+「推第一块」で最初の一枚を倒します。「分叉」は分岐、「台阶」は階段、「方阵」は最後のドミノの列、「整幅画」は完成した絵です。
+
+`works/domino-reveal/index.html` · [source.js](../works/domino-reveal/source.js)
+
+<a id="snowy-apartment"></a>
+
+### 雪の夜のアパート / 雪夜公寓
+
+[▶ オンラインで体験](https://ma1902056219-coder.github.io/openpixel/works/snowy-apartment/)
+
+9つの部屋をのぞいたり、配達員が階段を上る様子を追ったりできます。
+
+部屋をクリックすると拡大し、もう一度クリックすると全景に戻ります。「跟拍快递员」は配達員を追い、「全景」は全景に戻します。
+
+`works/snowy-apartment/index.html` · [source.js](../works/snowy-apartment/source.js)
+
+<a id="wobbly-pudding"></a>
+
+### ぷるぷるプリン / 布丁
+
+[▶ オンラインで体験](https://ma1902056219-coder.github.io/openpixel/works/wobbly-pudding/)
+
+プリンを引っ張り、揺らしたりスプーンですくったりできます。
+
+プリンをドラッグして離すと揺れます。タップすると一口すくえます。「再来一个」で新しいプリンを出せます。
+
+`works/wobbly-pudding/index.html` · [source.js](../works/wobbly-pudding/source.js)
+
+<a id="slow-motion-splash"></a>
+
+### しぶきのスローモーション / 水花慢放
+
+[▶ オンラインで体験](https://ma1902056219-coder.github.io/openpixel/works/slow-motion-splash/)
+
+ミルクの一滴が冠の形にはねます。
+
+液面を押すと一滴落ちます。長押しで時間が10分の1の速さになり、「换液体」で4種類の液体を切り替えられます。
+
+`works/slow-motion-splash/index.html` · [source.js](../works/slow-motion-splash/source.js)
+
+<a id="octopus-camouflage"></a>
+
+### タコの擬態 / 章鱼变色
+
+[▶ オンラインで体験](https://ma1902056219-coder.github.io/openpixel/works/octopus-camouflage/)
+
+タコが周囲の色や模様に合わせて姿を変えます。
+
+岩、サンゴ、海藻、砂の上をタップして色を変えます。タコをなぞると色の波が広がり、タップすると墨を吐きます。
+
+`works/octopus-camouflage/index.html` · [source.js](../works/octopus-camouflage/source.js)
+
+<a id="vinyl-scratcher"></a>
+
+### レコードのスクラッチ / 黑胶唱片
+
+[▶ オンラインで体験](https://ma1902056219-coder.github.io/openpixel/works/vinyl-scratcher/)
+
+レコードを逆に回すと音も逆再生になります。
+
+音を有効にしてレコードをドラッグします。押さえたまま手を止めると音が止まり、離すと自動で回転が戻ります。右のスライダーで回転速度を変えられます。
+
+`works/vinyl-scratcher/index.html` · [source.js](../works/vinyl-scratcher/source.js)
+
+<a id="cosmic-zoom"></a>
+
+### 10の26乗 / 十的二十六次方
+
+[▶ オンラインで体験](https://ma1902056219-coder.github.io/openpixel/works/cosmic-zoom/)
+
+湖畔から視点を引き、銀河の外まで広げます。
+
+「手动尺度」を有効にし、「尺度」スライダーを動かします。手動モードを切ると自動のズームに戻ります。
+
+`works/cosmic-zoom/index.html` · [source.js](../works/cosmic-zoom/source.js)
+
+<a id="stop-time-vfx"></a>
+
+### 時が止まる / 时间停止
+
+[▶ オンラインで体験](https://ma1902056219-coder.github.io/openpixel/works/stop-time-vfx/)
+
+雨粒、葉、コインが止まり、時計の針が動き続けます。
+
+「重播」で再生、「暂停」で一時停止できます。「◀ 帧」「帧 ▶」でコマ送りするか、一覧からコマを選びます。
+
+`works/stop-time-vfx/index.html` · [source.js](../works/stop-time-vfx/source.js)
+
+<a id="firefly-synchrony"></a>
+
+### ホタルの明滅がそろう / 萤火同步
+
+[▶ オンラインで体験](https://ma1902056219-coder.github.io/openpixel/works/firefly-synchrony/)
+
+一か所の光がホタルの群れに広がります。
+
+タップで光のリズムを刻み、長押しで集め、ドラッグで散らします。「打乱节奏」で明滅のタイミングをばらばらにします。
+
+`works/firefly-synchrony/index.html` · [source.js](../works/firefly-synchrony/source.js)

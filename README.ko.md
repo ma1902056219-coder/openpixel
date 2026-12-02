@@ -8,7 +8,7 @@
 
 **픽셀 세계를 나만의 작품으로.**
 
-연못의 물결부터 은하 충돌까지, 브라우저에서 실시간으로 그리는 46개의 픽셀 실험입니다.
+연못의 물결부터 은하 충돌까지, 브라우저에서 실시간으로 그리는 56개의 픽셀 실험입니다.
 
 <img src="docs/assets/badge-works.ko.svg" alt="작품"> <img src="docs/assets/badge-runtime.ko.svg" alt="실행"> <img src="docs/assets/badge-license.ko.svg" alt="라이선스">
 
@@ -25,12 +25,39 @@
 <img src="docs/assets/showcase.gif" alt="실제 실행 화면: 물결, 물고기 떼, 은하 충돌" width="850">
 </div>
 
-실제로 실행한 작품 화면입니다. 46개 작품을 온라인으로 체험하거나 소스를 다운로드해 나만의 작품으로 바꿔 보세요.
+실제로 실행한 작품 화면입니다. 56개 작품을 온라인으로 체험하거나 소스를 다운로드해 나만의 작품으로 바꿔 보세요.
 
 - **직접 만져보기:** 비단잉어에게 먹이를 주고, 자기장을 움직이고, 성에를 닦고, 모래에 무늬를 남겨 보세요.
 - **변화 관찰하기:** 위성은 고리가 되고, 물고기는 돌고래를 피하며, 별의 궤적은 긴 꼬리를 만듭니다.
 - **장면 속으로 들어가기:** 보스 전투, 노을 속 드라이브, 퍼즐을 맞추면 움직이는 마을.
 - **소스 수정하기:** 작품마다 독립 폴더, 소스 코드, 설명을 제공합니다. 빌드나 AI API가 필요하지 않습니다.
+
+## 여섯 번째 공개 · 픽셀 실험 10개
+
+잡동사니를 90도 돌리면 벽에 다른 그림자가 나타납니다. 도미노가 펼쳐 놓는 그림을 보고, 눈 내리는 아파트를 둘러보고, 음반을 긁거나 우유가 튀는 모습을 천천히 볼 수 있습니다.
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/shadow-sculpture/"><img src="works/shadow-sculpture/poster.webp" alt="잡동사니가 만든 그림자" width="100%"><br><strong>잡동사니가 만든 그림자</strong></a><br><sub>잡동사니를 90도 돌리면 다른 실루엣이 나타납니다.</sub><br><a href="works/shadow-sculpture/source.js">소스</a> · <a href="docs/works.ko.md#shadow-sculpture">조작 안내</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/domino-reveal/"><img src="works/domino-reveal/poster.webp" alt="도미노가 밝혀낸 그림" width="100%"><br><strong>도미노가 밝혀낸 그림</strong></a><br><sub>도미노가 한 줄씩 쓰러지며 아이가 그린 그림이 나타납니다.</sub><br><a href="works/domino-reveal/source.js">소스</a> · <a href="docs/works.ko.md#domino-reveal">조작 안내</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/snowy-apartment/"><img src="works/snowy-apartment/poster.webp" alt="눈 내리는 밤의 아파트" width="100%"><br><strong>눈 내리는 밤의 아파트</strong></a><br><sub>아홉 방을 둘러보거나 배달원이 계단을 오르는 모습을 따라갑니다.</sub><br><a href="works/snowy-apartment/source.js">소스</a> · <a href="docs/works.ko.md#snowy-apartment">조작 안내</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/wobbly-pudding/"><img src="works/wobbly-pudding/poster.webp" alt="말랑말랑 푸딩" width="100%"><br><strong>말랑말랑 푸딩</strong></a><br><sub>푸딩을 당겨 흔들고 숟가락으로 한 입 뜰 수 있습니다.</sub><br><a href="works/wobbly-pudding/source.js">소스</a> · <a href="docs/works.ko.md#wobbly-pudding">조작 안내</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/slow-motion-splash/"><img src="works/slow-motion-splash/poster.webp" alt="물보라 슬로 모션" width="100%"><br><strong>물보라 슬로 모션</strong></a><br><sub>우유 한 방울이 튀어 왕관 모양을 만듭니다.</sub><br><a href="works/slow-motion-splash/source.js">소스</a> · <a href="docs/works.ko.md#slow-motion-splash">조작 안내</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/octopus-camouflage/"><img src="works/octopus-camouflage/poster.webp" alt="문어의 위장" width="100%"><br><strong>문어의 위장</strong></a><br><sub>문어가 주변의 색과 무늬를 따라 바뀝니다.</sub><br><a href="works/octopus-camouflage/source.js">소스</a> · <a href="docs/works.ko.md#octopus-camouflage">조작 안내</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/vinyl-scratcher/"><img src="works/vinyl-scratcher/poster.webp" alt="음반 스크래치" width="100%"><br><strong>음반 스크래치</strong></a><br><sub>음반을 뒤로 돌리면 소리도 역재생됩니다.</sub><br><a href="works/vinyl-scratcher/source.js">소스</a> · <a href="docs/works.ko.md#vinyl-scratcher">조작 안내</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/cosmic-zoom/"><img src="works/cosmic-zoom/poster.webp" alt="10의 26제곱" width="100%"><br><strong>10의 26제곱</strong></a><br><sub>호숫가에서 출발해 은하를 지나갈 때까지 화면을 축소합니다.</sub><br><a href="works/cosmic-zoom/source.js">소스</a> · <a href="docs/works.ko.md#cosmic-zoom">조작 안내</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/stop-time-vfx/"><img src="works/stop-time-vfx/poster.webp" alt="시간 정지" width="100%"><br><strong>시간 정지</strong></a><br><sub>빗방울, 낙엽, 동전은 멈추고 시곗바늘은 계속 움직입니다.</sub><br><a href="works/stop-time-vfx/source.js">소스</a> · <a href="docs/works.ko.md#stop-time-vfx">조작 안내</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/firefly-synchrony/"><img src="works/firefly-synchrony/poster.webp" alt="반딧불이의 동기화" width="100%"><br><strong>반딧불이의 동기화</strong></a><br><sub>한 번의 빛이 반딧불이 무리 전체로 퍼집니다.</sub><br><a href="works/firefly-synchrony/source.js">소스</a> · <a href="docs/works.ko.md#firefly-synchrony">조작 안내</a></td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
+</table>
 
 ## 다섯 번째 공개 · 픽셀 실험 5개
 
@@ -226,7 +253,7 @@ source.js를 읽고 초기화, 프레임별 갱신, 그리기 함수를 찾아�
 
 ## 업데이트와 참여
 
-다섯 차례 공개로 현재 총 46개 작품을 제공합니다. 새로운 효과도 비정기적으로 공개할 예정입니다. 조작성, 시각 효과, 성능 개선을 환영합니다. 문제를 제보할 때는 작품명, 브라우저, 재현 단계를 적어주세요. Pull Request에는 변경 내용과 데모·수동 조작 확인 결과를 함께 적어주세요. 원문 참여 안내는 [CONTRIBUTING.md](CONTRIBUTING.md)에 있습니다.
+여섯 차례 공개로 현재 총 56개 작품을 제공합니다. 새로운 효과도 비정기적으로 공개할 예정입니다. 조작성, 시각 효과, 성능 개선을 환영합니다. 문제를 제보할 때는 작품명, 브라우저, 재현 단계를 적어주세요. Pull Request에는 변경 내용과 데모·수동 조작 확인 결과를 함께 적어주세요. 원문 참여 안내는 [CONTRIBUTING.md](CONTRIBUTING.md)에 있습니다.
 
 ## 제작자와 라이선스
 
